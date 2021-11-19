@@ -5,3 +5,6 @@ Welcome to Gladius - The Zealandia Systems' version of the popular open sauce GC
 
 ## Download Gladius
 https://github.com/Zealandia-Systems/Gladius/releases
+
+
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/GladiusOverview.png)
