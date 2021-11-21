@@ -12,6 +12,8 @@ You must click the "Disconnected" button to ensure the menu drops down.  Here yo
 
 ### Console
 
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/ConsoleConnected.png)
+
 ### G-Code Viewer 
 
 ### Visualizer
@@ -22,9 +24,17 @@ You must click the "Disconnected" button to ensure the menu drops down.  Here yo
 
 This widget helps you use a touch plate to set your Work Coordinate System offsets.   In order to use the "Probe XYZ" Function, you must have selected the correct corner you have placed the touch plate onto.
 
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/ProbeNotActive.png)
+
 ### Spindle Widget
 
 This Widget provides manual Spindle Control
+
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/SpindleActive.png)
+
+### Controller Status
+
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/ControllerActive.png)
 
 
 ## Settings
