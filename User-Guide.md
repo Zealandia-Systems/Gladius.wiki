@@ -47,6 +47,8 @@ Clicking on Settings will open up a tabbed UI.
 
 ###  Work Coordinates
 
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/CoordinateSystemsActive.png)
+
 ###  Pockets
 
 ###  Connection Error
