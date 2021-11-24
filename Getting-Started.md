@@ -24,11 +24,9 @@ Download the latest firmware for your machine here:
 
 In order to do a firmware update, you will need to enter M997 into the console in Gladius.   Once you do this, the controller will restart and open a USB drive on your PC.  Click and drag or copy and past this attached firmware file into the USB drive.  Once complete, the controller will automatically reboot and install the update.
 
-## Post Processors
+## SwordFish Post Processor
 
-### SwordFish Post Processor
-
-Autodesk Fusion 360:
+###  Autodesk Fusion 360
 
 https://github.com/Zealandia-Systems/fusion360-postprocessor/releases
 
@@ -38,7 +36,7 @@ Handy guide to installing a Post Processor in Fusion360
 
 https://www.youtube.com/watch?v=eY8e4un-wm0
 
-### Vectric V-Carve:
+### Vectric V-Carve
 
 https://github.com/Zealandia-Systems/Swordfish-Vectric-Postprocessor
 
@@ -113,7 +111,7 @@ Here's a little video  https://youtu.be/dJzfIMFA8z4
 
 
 ---
-## Setting Workspace Limits:
+## Setting Workspace Limits
 
 You will need to make sure limits are set:
 
