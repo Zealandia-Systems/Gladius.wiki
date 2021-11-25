@@ -52,6 +52,8 @@ On the right hand side of the screen, you will see some arrows and stuff.  Click
 
 You can change the distance in which the machine moves by clicking the big + or - buttons, or by dropping down the box above them.
 
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/AxisActive.png)
+
 ---
 
 ## Tool Offset Probe Calibration
