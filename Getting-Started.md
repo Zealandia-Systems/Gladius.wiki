@@ -138,12 +138,14 @@ You will need to set the default spindle driver:
 1.5kw:
 
 M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}
+
 M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}
  
 
 2.2kw:
 
 M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}
+
 M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}
 
  
