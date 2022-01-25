@@ -68,23 +68,14 @@ Move the spindle directly above the tool probe, before running the following g-c
  
 
 ; clear any active tool offset
-
 G49
-
 ; select the tool probe wcs
-
 G59.9
-
 ; run the probe
-
 G37
-
 ; set the coordinates
-
 G10 L20 P60 X0 Y0
-
 ; save the settings
-
 M500
 
 Here is a little video on how it functions once its calibrated.  Get a 6mm drill bit or one of your new tools, measure it with some calipers as you will need it for the calibration.
@@ -146,26 +137,19 @@ You will need to set the default spindle driver:
 
 1.5kw:
 
-G10 L54 D1 T1
-
-G10 L55 P1 D1 I10 V18000
-
+M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}
+M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}
  
 
 2.2kw:
 
-G10 L54 D1 T1
-
-G10 L55 P1 D1 I10 V18000
+M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}
+M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}
 
  
-
 6kw:
 
-G10 L54 D1 T2
-
-G10 L55 P1 D1 I10 V24000
-
+[fix]
  
 
  
