@@ -77,6 +77,8 @@ Move the spindle directly above the tool probe, before running the following g-c
     G10 L20 P60 X0 Y0
     ; save the settings
     M500
+    ; Return to G54 Coordinate system
+    G54
 
 Here is a little video on how it functions once its calibrated.  Get a 6mm drill bit or one of your new tools, measure it with some calipers as you will need it for the calibration.
 https://youtu.be/LnDZ8_u_FLo
