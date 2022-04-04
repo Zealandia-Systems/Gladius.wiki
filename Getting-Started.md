@@ -129,6 +129,11 @@ You will need to make sure limits are set:
 
     M213 X1330 Y2630 Z0
 
+---
+## Enabling Automatic Tool changer function
+
+     M2000 O2 ?/tooling >{"automatic":true}
+
 
 ---
 ## Selecting installed VFD
