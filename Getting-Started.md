@@ -1,4 +1,4 @@
-## Gladius
+## 1. Gladius
 
 Download and install, or update to the latest version of our Control Software, Gladius
 
@@ -6,11 +6,17 @@ Download and install, or update to the latest version of our Control Software, G
 https://github.com/Zealandia-Systems/Gladius/releases
 
 
-To connect to the machine, open Gladius, and you will need to Click the Big Blue button "Disconnected" to show the drop down menu. 
+## 2. Connect to the machine
 
-Select the correct com port, and hit "Open".
+1) Open Gladius, 
+2) Click the Big Blue button "Disconnected" to show the drop down menu. 
+3) Select the correct com port, and hit "Open".
 
-Next, press "Homing" to home your machine.  It will move and home all the axis'.
+## 3. Home your machine
+
+Press "Homing" to home your machine.  It will move and home all the axis'.
+
+## 4.   Have fun!
 
 ---
 ## Firmware
