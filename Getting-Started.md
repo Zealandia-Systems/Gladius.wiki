@@ -12,11 +12,23 @@ https://github.com/Zealandia-Systems/Gladius/releases
 2) Click the Big Blue button "Disconnected" to show the drop down menu. 
 3) Select the correct com port, and hit "Open".
 
+
 ## 3. Home your machine
 
 Press "Homing" to home your machine.  It will move and home all the axis'.
 
-## 4.   Have fun!
+
+## 4. Moving the Machine
+
+
+On the right hand side of the screen, you will see some arrows and stuff.  Clicking the arrows will cause the machine to move.  At the top of that segment is a little keyboard, and hovering your mouse over it will tell you its keyboard shortcuts. 
+
+You can change the distance in which the machine moves by clicking the big + or - buttons, or by dropping down the box above them.
+
+![](https://github.com/Zealandia-Systems/Gladius/blob/master/Wiki/Images/AxisActive.png)
+
+
+## 5.   Have fun!
 
 Now the machine is enabled and ready to be used
 
