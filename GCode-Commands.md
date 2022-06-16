@@ -3,17 +3,21 @@
 
 ## G Commands
 
+### G0
+
+Rapid move, Linear
+
 ### G1  
 
-Linear Move
+Feed Move, linear
 
 ### G2
 
-Arc or Circle
+Arc or Circle, CW
 
 ### G3
 
-Arc or Circle
+Arc or Circle  CCW
 
 ### G20
 
