@@ -35,12 +35,19 @@ Before calibrating the G59.9 (tool probe) WCS, you should install a tool into th
 
 Move the spindle directly above the tool probe, before running the following g-code.  (ATC machines will need to turn off soft limits)
 
-`G49   //clear offset`
-`G59.9 //selecting tool probe WCS P60`
-`G37 //run probe`
-`G10 L2 P60 X0 Y0 // set coordinates`
-`M500 //save `
-`G54.0 / change back into another WCS`
+
+     G49   //clear offset
+
+     G59.9 //selecting tool probe WCS P60
+
+     G37 //run probe
+
+     G10 L2 P60 X0 Y0 // set coordinates
+
+     M500 //save 
+  
+     G54.0 / change back into another WCS
+
 
 Run a tool change after to make sure this works and to get the correct tool height as the first just is a reference calibration
  
