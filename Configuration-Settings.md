@@ -42,7 +42,7 @@ Move the spindle directly above the tool probe, before running the following g-c
 
      G37 //run probe
 
-     G10 L2 P60 X0 Y0 // set coordinates
+     G10 L20 P60 X0 Y0 // set coordinates
 
      M500 //save 
   
