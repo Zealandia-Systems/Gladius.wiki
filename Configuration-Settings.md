@@ -49,10 +49,8 @@ Move the spindle directly above the tool probe, before running the following g-c
      G54.0 / change back into another WCS
 
 
-Run a tool change after to make sure this works and to get the correct tool height as the first just is a reference calibration
+IMPORTANT::  Run a tool change after calibration to make sure the correct tool height is set, as the calibration steps do not do this!
  
-
-
 
 Here is a little video on how it functions once its calibrated.  Get a 6mm drill bit or one of your new tools, measure it with some calipers as you will need it for the calibration.
 https://youtu.be/LnDZ8_u_FLo
