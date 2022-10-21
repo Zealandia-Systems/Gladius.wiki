@@ -104,4 +104,4 @@ as well as the maximum rpm supported by the spindle:
 `M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":24000}`
 
 and, if the spindle has an electric fan, you will need to enable it:  
-`M2000 O0 ?/tooling/driverParameters/1 >{"index":0,"driver":0,"id":11,"value":1}`
+`M2000 O0 ?/tooling/driverParameters/1 >{"index":0,"driver":0,"id":11,"value":"true"}`
