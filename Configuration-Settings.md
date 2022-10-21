@@ -92,17 +92,16 @@ You will need to make sure limits are set:
 
 You will need to set the default spindle driver:
 
- * Changzou H100
-    `M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}`
- * Fuling DZB
-    `M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":1}`
+**Changzou H100**
+`M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":0}`
+**Fuling DZB**
+`M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":1}`
 
 as well as the maximum rpm supported by the spindle:
- * 18000 RPM
-    `M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}`
- * 24000 RPM
-    `M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":24000}`
+**18000 RPM**
+`M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":18000}`
+**24000 RPM**
+`M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":24000}`
 
 and, if the spindle has an electric fan, you will need to enable it:
-    `M2000 O0 ?/tooling/driverParameters/1 >{"index":0,"driver":0,"id":11,"value":1}`
----
+`M2000 O0 ?/tooling/driverParameters/1 >{"index":0,"driver":0,"id":11,"value":1}`
