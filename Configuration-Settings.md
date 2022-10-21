@@ -110,7 +110,11 @@ You will need to set the default spindle driver:
  
     6kw:
 
-    [fix]
+    M2000 O0 ?/tooling/drivers/0 >{"index":0,"type":1}
+
+    M2000 O0 ?/tooling/driverParameters/0 >{"index":0,"driver":0,"id":10,"value":24000}
+
+    M2000 O0 ?/tooling/driverParameters/1 >{"index":0,"driver":0,"id":11,"value":1}
  
 
  
