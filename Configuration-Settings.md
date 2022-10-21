@@ -88,7 +88,7 @@ You will need to make sure limits are set:
 
 
 ---
-## Selecting installed VFD
+## Configuring VFD and Spindle
 
 You will need to set the default spindle driver:
 
